@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html> 
+<head>
+    <title>SECOND PAGE</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+
+    <video class="bvid" autoplay muted loop playsinline>
+        <source src="sunflower.mp4" type="video/mp4">
+    </video>
+
+    <div class="containr">
+        <p>YOUR FAVORITE FLOWER! And...</p>
+
+        <!-- Button to go to last page -->
+        <button class="btn" onclick="goNext()">NEXT</button>
+    </div>
+
+    <script>
+        function goNext() {
+            // Tell last page to play music
+            localStorage.setItem("playMusic", "yes");
+            window.location.href = "last.html";
+        }
+    </script>
+
+</body>
+</html>

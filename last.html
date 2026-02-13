@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<title> LAST </title>
+ <linK rel="stylesheet" href="styled.css">
+
+    <body>
+        <video class="vids" autoplay muted loop playsinline>
+        <source src="bg.mp4" type="video/mp4">
+        </video>
+
+        <img src="boquet.gif" class="mygif">
+
+        <div class="text">
+            <h2>HERE'S</h2>
+            <h2>YOUR</h2>
+            <h2>FLOWER</h2>
+            <h2>BOUQUET</h2>
+            <h2>- Badeth</h2>
+        </div>
+
+        <div class="ctn">
+            <div class="box1">
+                <img src="ps1.jpg" class="photo1">
+            </div>
+            <div class="box2">
+                <h1 class="message">I dont know what i say, but i hope that through this coding and efforts, u can feel how much I LOVE YOU! Happy Valentines Day, baby! </h1>
+            </div>
+            <div class="box3">
+                 <img src="ps.jpg" class="photo2">
+            </div>
+        </div>
+        
+        
+        <audio id="bgMusic" loop>
+        <source src="statue.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const bgMusic = document.getElementById("bgMusic");
+
+        // Play music if NEXT button was clicked
+        if (localStorage.getItem("playMusic") === "yes") {
+            bgMusic.play().catch(error => {
+                console.log("Autoplay blocked:", error);
+            });
+        }
+    </script>
+
+    </body>
+    
